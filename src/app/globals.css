@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root { --paper: #f7f4ec; --ink: #23352c; --muted: #6f786d; --accent: #d96f4e; --line: #e7e1d5; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+::selection { background: #e8c6a7; color: #23352c; }
